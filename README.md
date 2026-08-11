@@ -10,6 +10,7 @@
 
 | Project | What it is |
 |---|---|
+| **[development-process](https://github.com/DigitalMeatbag/development-process)** | A formal documentation-driven development process for turning raw ideas into implemented systems — explicit phases for spec, build, review, remediation, and convergence, designed for agentic-assisted engineering. |
 | **[job-search](https://github.com/DigitalMeatbag/job-search)** | A contract-driven Python pipeline that turns a verified candidate fact base and a job description into an evidence-grounded, ATS-safe DOCX/PDF resume — deterministic fit scoring, gated Ollama-assisted planning and writing, fail-closed validation at every stage. |
 | **[earhole](https://github.com/DigitalMeatbag/earhole)** | A 14-crate Rust/wgpu real-time system-audio visualizer — WASAPI and PipeWire capture, real-time DSP, GPU-resident rendering, 180+ tests. |
 | **[otto-von-grad](https://github.com/DigitalMeatbag/otto-von-grad)** | A reverse-mode tensor autograd engine written from scratch in C — N-D tensors, multi-head attention, transformer/GPT blocks, optional CUDA/cuBLAS acceleration and BF16 mixed precision. |
