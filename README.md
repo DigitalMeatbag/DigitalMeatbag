@@ -1,6 +1,6 @@
 ![DigitalMeatbag](digitalmeatbag.svg)
 
-**Staff-level software engineer** — ~20 years across startups, enterprise platforms, consulting, and engineering leadership. Recent track record includes closing all five critical/high findings from an independent penetration test within one month (SOC 2 Type II), and leading the initial transition to a US engineering organization as a Vice President of Engineering. Currently deep in self-directed systems and ML work: real-time Rust/GPU audio processing, a from-first-principles autograd/transformer stack in C with CUDA acceleration, and safety-conscious agentic engineering.
+**Staff-level software engineer** with ~20 years across startups, enterprise platforms, consulting, and engineering leadership. Recent track record includes closing all five critical/high findings from an independent penetration test within one month (SOC 2 Type II), and leading the initial transition to a US engineering organization as a Vice President of Engineering. Currently deep in self-directed systems and ML work: real-time Rust/GPU audio processing, a from-first-principles autograd/transformer stack in C with CUDA acceleration, and safety-conscious agentic engineering.
 
 📄 [**Résumé (PDF)**](./Anthony_Vargo_Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/apvargo/) · ✉️ [anthony@varg.ooo](mailto:anthony@varg.ooo)
 
