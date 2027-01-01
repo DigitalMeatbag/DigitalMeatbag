@@ -1,6 +1,6 @@
 ![DigitalMeatbag](digitalmeatbag.svg)
 
-💼 [LinkedIn](https://www.linkedin.com/in/apvargo/) · ✉️ [anthony@varg.ooo](mailto:anthony@varg.ooo)
+💼 [LinkedIn](https://www.linkedin.com/in/apvargo/) · ✉️ [anthony@varg.ooo](mailto:anthony@varg.ooo) · [![ORCID 0009-0003-6273-5176](https://img.shields.io/badge/ORCID-0009--0003--6273--5176-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-6273-5176)
 
 ---
 
