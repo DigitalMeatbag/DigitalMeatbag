@@ -1,5 +1,6 @@
 ![DigitalMeatbag](digitalmeatbag.svg)
 
+# Independent Verification of OpenAI's Cosmic Censorship Formalization
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859188.svg)](https://doi.org/10.5281/zenodo.25859188)
 
 💼 [LinkedIn](https://www.linkedin.com/in/apvargo/) · ✉️ [anthony@varg.ooo](mailto:anthony@varg.ooo)
