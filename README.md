@@ -30,7 +30,3 @@ Independently reproduced the computational verification of OpenAI's published Le
 - **Systems, ML & AI:** Rust, C, Python, CUDA, wgpu, real-time DSP, automatic differentiation, transformers, computer vision, agentic systems
 - **Backend & platforms:** C#, .NET/ASP.NET Core, REST/SOAP APIs, distributed systems, auth (RBAC/SSO/MFA/OAuth2), SQL Server, PostgreSQL
 - **Cloud & delivery:** Azure, AWS, GCP, Docker, Kubernetes, CI/CD, cloud security
-
----
-
-*Open to Staff-level engineering opportunities.*
